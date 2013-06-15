@@ -37,3 +37,4 @@ These steps/tips are based on my install process on 6/14/2013.
 1. XAMPP Control gets unhappy if it's not Run as an Administrator. Run it as an Administrator.
 2. There may be some magic quotes issues. I can't remember.
 3. On a clean install, /out/ and /thumbs/ must be added to the root directory in order for titles to render.
+4. Ran in to an issue with PHP 5.4 and Imagick. writeImage paths are no longer relative, must be realpath()'d
