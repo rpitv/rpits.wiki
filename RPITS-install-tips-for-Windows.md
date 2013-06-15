@@ -21,15 +21,16 @@ These steps/tips are based on my install process on 6/14/2013.
 4. Decrease error sensitivity. Ctrl+F 'error_reporting = E_ALL'. Set to 'E_ALL & ~E_NOTICE & ~E_STRICT & ~E_DEPRECATED'. E_NOTICE can be useful for debugging (it points out obvious errors). At some point, the codebase should be cleaned up to remove errors. It's not currently "some point".
 5. Restart Apache in XAMPP Control Panel.
 
+### MySQL/Database Setup
+
+1. You'll want a database of titles. Eventually, a start-up SQL file will be provided.
+2. Until then, I recommend copying the rpits and rpihockey folders out of the {mysql}/data/ directory of either the Graphics server, or from Reilly's install.
+
 ### Installing RPITS
 
 1. Clone/copy rpits in to {xampp}/htdocs/rpits/
 2. Visit localhost/rpits/imagick.php. You should see a success image. If not, complain to Reilly.
-
-### MySQL Notes
-
-1. You'll want a database of titles. Eventually, a start-up SQL file will be provided.
-2. Until then, I recommend copying the rpits and rpihockey folders out of the {mysql}/data/ directory of either the Graphics server, or from Reilly's install.
+3. Visit localhost/rpits/ and enjoy.
 
 ### Other notes
 
