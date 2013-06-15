@@ -1,3 +1,5 @@
+These steps/tips are based on my install process on 6/14/2013.
+
 ### Installing XAMPP and ImageMagick
 
 1. Download XAMPP 1.8.1 - http://sourceforge.net/projects/xampp/files/XAMPP%20Windows/1.8.1/xampp-win32-1.8.1-VC9-installer.exe/download
