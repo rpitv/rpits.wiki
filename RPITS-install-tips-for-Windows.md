@@ -1,4 +1,4 @@
-## Installing XAMPP and ImageMagick
+### Installing XAMPP and ImageMagick
 
 1. Download XAMPP 1.8.1 - http://sourceforge.net/projects/xampp/files/XAMPP%20Windows/1.8.1/xampp-win32-1.8.1-VC9-installer.exe/download
 2. Install XAMPP. C:/xampp/ is preferred/default
@@ -11,7 +11,7 @@
 8. Add 'extension=php_imagick_ts.dll' to {xampp}/php/php.ini . Anywhere is fine, I put it with the rest of the extension definitions
 9. In XAMPP Control Panel, start/restart Apache. Click Logs > php_error_log. If no errors, go to localhost/xampp/phpinfo.php. Ctrl+f "imagick". If found, success. If not, try rebooting Windows and restarting Apache Then complain to Reilly.
 
-## Configuring XAMPP's default php.ini
+### Configuring XAMPP's default php.ini
 
 1. Open {xampp}/php/php.ini
 2. RPITS, for better or for worse (for worse), uses short tags. Ctrl-F 'short_open_tag = Off', set to 'On'.
@@ -19,12 +19,12 @@
 4. Decrease error sensitivity. Ctrl+F 'error_reporting = E_ALL'. Set to 'E_ALL & ~E_NOTICE & ~E_STRICT & ~E_DEPRECATED'. E_NOTICE can be useful for debugging (it points out obvious errors). At some point, the codebase should be cleaned up to remove errors. It's not currently "some point".
 5. Restart Apache in XAMPP Control Panel.
 
-## MySQL Notes
+### MySQL Notes
 
 1. Eventually, a start-up SQL file will be provided.
 1. Until then, I recommend copying the rpits and rpihockey folders out of the {mysql}/data/ directory of either the Graphics server, or from Reilly's install.
 
-## Other notes
+### Other notes
 
 1. XAMPP Control gets unhappy if it's not Run as an Administrator. Run it as an Administrator.
 2. There may be some magic quotes issues. I can't remember.
