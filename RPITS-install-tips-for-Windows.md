@@ -17,7 +17,7 @@ These steps/tips are based on my install process on 6/14/2013.
 
 1. Open {xampp}/php/php.ini
 2. RPITS, for better or for worse (for worse), uses short tags. Ctrl-F 'short_open_tag = Off', set to 'On'.
-3. In order to see PHP errors rather than broken images, turn off output buffering. Ctrl+F 'output_buffering = 4096', set to 'On'.
+3. In order to see PHP errors rather than broken images, turn off output buffering. Ctrl+F 'output_buffering = 4096', set to 'Off'.
 4. Decrease error sensitivity. Ctrl+F 'error_reporting = E_ALL'. Set to 'E_ALL & ~E_NOTICE & ~E_STRICT & ~E_DEPRECATED'. E_NOTICE can be useful for debugging (it points out obvious errors). At some point, the codebase should be cleaned up to remove errors. It's not currently "some point".
 5. Restart Apache in XAMPP Control Panel.
 
