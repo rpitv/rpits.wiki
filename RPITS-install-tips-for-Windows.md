@@ -1,12 +1,13 @@
 These steps/tips are based on my install process on 6/14/2013.
-__Amended 7/4/2014 to fix dead links__
+
+_Amended 7/4/2014 to fix dead links_
 
 ### Installing XAMPP and ImageMagick
 
 1. Download XAMPP: https://www.apachefriends.org/download.html 
 2. Install XAMPP. C:/xampp/ is preferred/default
 3. XAMPP Control Panel should run automatically. Install services for PHP and Apache. If toggles are disabled, quit XAMPP Control and start it again as an Administrator.
-4. Go here: http://www.peewit.fr/imagick/ Download php_imagick.dll under the Thread Safe header. Note the version of ImageMagick listed and make sure your version of PHP matches the version distributed with XAMPP.
+4. Go here: http://www.peewit.fr/imagick/ Download php_imagick.dll under the Thread Safe header. Note the version of ImageMagick listed and make sure the listed version of PHP matches the version distributed with XAMPP.
 5. Download the matching version of ImageMagick. At time of writing, this was ImageMagick 6.8.4-0-Q16-x86 (NOT 64bit!!!) - http://ftp.icm.edu.pl/packages/unix/graphics/ImageMagick/binaries/ImageMagick-6.8.4-0-Q16-x86-dll.exe (Hit the /binaries/ directory and find the match if the version number has changed.
 6. Install ImageMagick. Anywhere should be fine. I have mine in C:/xampp/ImageMagick.
 7. Run CMD, type 'convert'. A bunch of text should display. If only one line displays, ImageMagick did not add itself to your path properly.
@@ -30,8 +31,9 @@ __Amended 7/4/2014 to fix dead links__
 ### Installing RPITS
 
 1. Clone/copy rpits in to {xampp}/htdocs/rpits/
-2. Visit localhost/rpits/imagick.php. You should see a success image. If not, complain to Reilly.
-3. Visit localhost/rpits/ and enjoy.
+2. Open config.sample.php and edit the MySQL server information
+3. Set $system_path_prefix to the path of the root folder on Apache
+4. Visit localhost/rpits/ to see if there are any warning messages. RPITS' default templates use a non-free font which is not included, causing titles to not render on a fresh install. Research into a free alternative is ongoing.
 
 ### Other notes
 
