@@ -3,7 +3,7 @@ __Amended 7/4/2014 to fix dead links__
 
 ### Installing XAMPP and ImageMagick
 
-1. Download XAMPP 1.8.1 - http://sourceforge.net/projects/xampp/files/XAMPP%20Windows/1.8.1/xampp-win32-1.8.1-VC9-installer.exe/download
+1. Download XAMPP: https://www.apachefriends.org/download.html 
 2. Install XAMPP. C:/xampp/ is preferred/default
 3. XAMPP Control Panel should run automatically. Install services for PHP and Apache. If toggles are disabled, quit XAMPP Control and start it again as an Administrator.
 4. Go here: http://www.peewit.fr/imagick/ Download php_imagick.dll under the Thread Safe header. Note the version of ImageMagick listed and make sure your version of PHP matches the version distributed with XAMPP.
