@@ -7,8 +7,8 @@ _Amended 7/4/2014 to fix dead links_
 1. Download XAMPP: https://www.apachefriends.org/download.html 
 2. Install XAMPP. C:/xampp/ is preferred/default
 3. XAMPP Control Panel should run automatically. Install services for PHP and Apache. If toggles are disabled, quit XAMPP Control and start it again as an Administrator.
-4. Go here: http://www.peewit.fr/imagick/ Download php_imagick.dll under the Thread Safe header. Note the version of ImageMagick listed and make sure the listed version of PHP matches the version distributed with XAMPP.
-5. Download the matching version of ImageMagick. At time of writing, this was ImageMagick 6.8.4-0-Q16-x86 (NOT 64bit!!!) - http://ftp.icm.edu.pl/packages/unix/graphics/ImageMagick/binaries/ImageMagick-6.8.4-0-Q16-x86-dll.exe (Hit the /binaries/ directory and find the match if the version number has changed.
+4. Go here: http://www.peewit.fr/imagick/ Download php_imagick.dll for the correct version of PHP under the Thread Safe header. Note the version of ImageMagick listed and make sure the listed version of PHP matches the version distributed with XAMPP.
+5. Download the matching version of ImageMagick. At time of writing, this was ImageMagick 6.8.6-8-Q16-x86 (NOT 64bit!!!) - http://ftp.sunet.se/pub/multimedia/graphics/ImageMagick/binaries/ImageMagick-6.8.6-8-Q16-x86-dll.exe (Hit the /binaries/ directory and find the match if the version number has changed.
 6. Install ImageMagick. Anywhere should be fine. I have mine in C:/xampp/ImageMagick.
 7. Run CMD, type 'convert'. A bunch of text should display. If only one line displays, ImageMagick did not add itself to your path properly.
 8. Place php_imagick.dll in {xampp}/php/ext/
